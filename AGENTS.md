@@ -7,8 +7,7 @@ profile model or Thunderstore manifest schema (the pack's `manifest.json` is ret
 
 ## Gate
 
-`gate` is the command. Each override in `.gate.toml` is there because a runner
-cannot resolve that check from PATH. The `windows-latest` test job is the only place
+`gate` is the command. The `windows-latest` test job is the only place
 Windows-only behaviour runs.
 No code is OS-specific; the Windows job runs the same tests. The Wine `Z:` launch-argument case is skipped there,
 since the `Z:` drive maps a Unix root.
