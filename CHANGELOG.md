@@ -6,6 +6,12 @@ Notable changes to `go-bepinex`. The format follows
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-14
+
+### Changed
+
+- Update dependencies: go-archive v0.3.3, go-dotnet v0.4.1, go-httpkit v0.3.3, go-safefs v0.10.1, go-semverish v0.3.2.
+
 ## [0.3.0] - 2026-11-21
 
 ### Changed
